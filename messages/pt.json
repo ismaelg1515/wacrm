@@ -2094,6 +2094,10 @@
         "dark": "escuro"
       },
       "themes": {
+        "teory": {
+          "name": "Teory",
+          "tagline": "Marca Teory: tinta em preto e branco com o azul da Teory."
+        },
         "violet": {
           "name": "Violeta",
           "tagline": "O padrão — transmite confiança com um toque descontraído."

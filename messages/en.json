@@ -2094,6 +2094,10 @@
         "dark": "dark"
       },
       "themes": {
+        "teory": {
+          "name": "Teory",
+          "tagline": "Teory brand — monochrome ink with the Teory blue."
+        },
         "violet": {
           "name": "Violet",
           "tagline": "The default — confident, slightly playful."

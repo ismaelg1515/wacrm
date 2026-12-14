@@ -2094,6 +2094,10 @@
         "dark": "다크"
       },
       "themes": {
+        "teory": {
+          "name": "Teory",
+          "tagline": "Teory 브랜드 — 흑백 잉크와 Teory 블루."
+        },
         "violet": {
           "name": "바이올렛",
           "tagline": "자신감에 경쾌함을 더한 기본 테마입니다."

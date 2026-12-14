@@ -14,6 +14,7 @@
  */
 
 export const THEME_IDS = [
+  "teory",
   "violet",
   "emerald",
   "cobalt",
@@ -23,7 +24,7 @@ export const THEME_IDS = [
 
 export type ThemeId = (typeof THEME_IDS)[number];
 
-export const DEFAULT_THEME: ThemeId = "violet";
+export const DEFAULT_THEME: ThemeId = "teory";
 
 export const STORAGE_KEY = "wacrm.theme";
 
@@ -67,6 +68,13 @@ export interface ThemeMeta {
 }
 
 export const THEMES: ReadonlyArray<ThemeMeta> = [
+  {
+    id: "teory",
+    name: "Teory",
+    tagline: "Teory brand — monochrome ink with the Teory blue.",
+    // Primary is ink: black in light mode, white in dark mode.
+    swatch: "linear-gradient(135deg, #141414 50%, #f7f7f7 50%)",
+  },
   {
     id: "violet",
     name: "Violet",

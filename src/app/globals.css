@@ -9,7 +9,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
   --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-sans);
+  --font-heading: var(--heading-face);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -92,6 +92,7 @@
 
 :root,
 html[data-mode="dark"] {
+  --heading-face: var(--font-sans);
   --background: oklch(0.13 0.01 260);
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.18 0.01 260);
@@ -160,6 +161,90 @@ html[data-mode="light"] {
 /* ---- ACCENT: primary color ---- */
 
 :root,
+/* ---- TEORY: brand theme (teory.ai) ----
+ * Unlike the accent-only themes, Teory also sets the neutral
+ * surfaces, radius and heading face, so it carries one block per
+ * mode. `html[data-theme="teory"]` is the dark default; the light
+ * block is more specific and must set every variable the dark one
+ * sets. Primary is monochrome ink (black on light, white on dark),
+ * as on teory.ai; the brand blue is the focus ring and chart color.
+ */
+html[data-theme="teory"] {
+  --background: #0c0d0f;
+  --foreground: #f0f0f0;
+  --card: #17191c;
+  --card-2: #1e2024;
+  --card-foreground: #f0f0f0;
+  --popover: #1c1e22;
+  --popover-foreground: #f0f0f0;
+  --secondary: #212428;
+  --secondary-foreground: #f0f0f0;
+  --muted: #212428;
+  --muted-foreground: #a1a4a5;
+  --accent: #212428;
+  --accent-foreground: #f0f0f0;
+  --border: #2a2d31;
+  --input: #2a2d31;
+  --sidebar: #000;
+  --sidebar-foreground: #f0f0f0;
+  --sidebar-accent: #212428;
+  --sidebar-accent-foreground: #f0f0f0;
+  --sidebar-border: #2a2d31;
+  --primary: #f7f7f7;
+  --primary-foreground: #0a0a0a;
+  --primary-hover: #fff;
+  --primary-soft: rgb(247 247 247 / 0.1);
+  --primary-soft-2: rgb(247 247 247 / 0.16);
+  --ring: #5488fd;
+  --chart-1: #5488fd;
+  --sidebar-primary: #f7f7f7;
+  --sidebar-primary-foreground: #0a0a0a;
+  --sidebar-ring: #5488fd;
+  --radius: 0.75rem;
+  --heading-face: var(--font-display), var(--font-sans);
+}
+
+html[data-theme="teory"][data-mode="light"] {
+  --background: #f2f2f2;
+  --foreground: #141414;
+  --card: #fff;
+  --card-2: #f7f7f7;
+  --card-foreground: #141414;
+  --popover: #fff;
+  --popover-foreground: #141414;
+  --secondary: #eaeaea;
+  --secondary-foreground: #141414;
+  --muted: #eaeaea;
+  --muted-foreground: #676767;
+  --accent: #eaeaea;
+  --accent-foreground: #141414;
+  --border: #d9d9d9;
+  --input: #d9d9d9;
+  --sidebar: #e7e7e7;
+  --sidebar-foreground: #141414;
+  --sidebar-accent: #e0e0e0;
+  --sidebar-accent-foreground: #141414;
+  --sidebar-border: #d9d9d9;
+  --primary: #141414;
+  --primary-foreground: #fafafa;
+  --primary-hover: #3a3a3a;
+  --primary-soft: rgb(20 20 20 / 0.07);
+  --primary-soft-2: rgb(20 20 20 / 0.12);
+  --ring: #1d56ea;
+  --chart-1: #1d56ea;
+  --sidebar-primary: #141414;
+  --sidebar-primary-foreground: #fafafa;
+  --sidebar-ring: #1d56ea;
+  --radius: 0.75rem;
+  --heading-face: var(--font-display), var(--font-sans);
+}
+
+@layer base {
+  html[data-theme="teory"] :is(h1, h2, h3) {
+    font-family: var(--heading-face);
+  }
+}
+
 html[data-theme="violet"] {
   --primary: oklch(0.526 0.247 293);
   --primary-foreground: oklch(0.985 0 0);
